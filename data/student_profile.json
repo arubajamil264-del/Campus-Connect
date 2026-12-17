@@ -1,0 +1,13 @@
+{
+    "student_id": 1,
+    "name": "Aruba Jamil",
+    "email": "aruba.jamil264@gmail.com",
+    "university": "UET Peshawar",
+    "field_of_study": "Electrical Engineering(Computing and AI)",
+    "interests": [
+        "AI",
+        "iot and embedded system",
+        "PCB Design"
+    ],
+    "saved_opportunities": []
+}
